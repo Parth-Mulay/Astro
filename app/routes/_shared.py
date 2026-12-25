@@ -264,7 +264,7 @@ TRANSLATIONS = {
         # Login and Signup portal translations
         "sign_in": "साइन इन करें",
         "sign_up": "साइन अप करें",
-        "join_astromatch": "एस्ट्रोमैच में शामिल हों",
+        "join_bhakti_astro_setu": "भक्ति एस्ट्रो सेतु में शामिल हों",
         "select_your_profile_type_to_register_and_get_started.": "पंजीकरण करने और शुरू करने के लिए अपने प्रोफ़ाइल प्रकार का चयन करें।",
         "seek_guidance_(client)": "मार्गदर्शन प्राप्त करें (क्लाइंट)",
         "provide_guidance_(jyotishi)": "मार्गदर्शन प्रदान करें (ज्योतिषी)",
@@ -320,7 +320,7 @@ TRANSLATIONS = {
         "detailed_horoscope": "विस्तृत राशिफल",
         "daily_panchang": "दैनिक पंचांग",
         "ask_me_(consult)": "मुझसे पूछें (परामर्श)",
-        "why_astromatch_(authentic_jyotish_guidance)": "एस्ट्रोमैच क्यों (सच्चा ज्योतिषीय मार्गदर्शन)",
+        "why_bhakti_astro_setu_(authentic_jyotish_guidance)": "भक्ति एस्ट्रो सेतु क्यों (सच्चा ज्योतिषीय मार्गदर्शन)",
         "aligning_destinies": "भाग्य संरेखण",
         "structured_background_details": "संरचित पृष्ठभूमि विवरण",
         "astrologers_get_full_details_before_starting_chat": "चैट शुरू करने से पहले ज्योतिषियों को पूरा विवरण मिलता है",

@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% block title %}Credit Points & Direct UPI Gateway – AstroMatch{% endblock %}
+{% block title %}Credit Points & Direct UPI Gateway – Bhakti Astro Setu{% endblock %}
 
 {% block content %}
 <div style="max-width: 680px; margin: 0 auto; padding: 10px 15px 40px;">
@@ -70,7 +70,7 @@
 
           <a 
             id="walletUpiLinkBtn" 
-            href="upi://pay?pa=bhaktiastro@upi&pn=Bhakti%20Astro&am=500&cu=INR&tn=WalletRecharge" 
+            href="upi://pay?pa=bhaktiastro@upi&pn=Bhakti%20Astro%20Setu&am=500&cu=INR&tn=WalletRecharge" 
             class="as-btn" 
             style="background: linear-gradient(135deg, #16a34a 0%, #15803d 100%); color: #ffffff; padding: 10px 18px; font-weight: 700; border-radius: 6px; text-decoration: none; display: inline-flex; align-items: center; gap: 6px; font-size: 13px; box-shadow: 0 4px 10px rgba(22, 163, 74, 0.3);"
           >
@@ -101,7 +101,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
   function updateWalletUpi() {
     const amt = select ? select.value : '500';
-    const upiUrl = 'upi://pay?pa=bhaktiastro@upi&pn=Bhakti%20Astro&am=' + amt + '&cu=INR&tn=WalletRecharge';
+    const upiUrl = 'upi://pay?pa=bhaktiastro@upi&pn=Bhakti%20Astro%20Setu&am=' + amt + '&cu=INR&tn=WalletRecharge';
     if (qrImg) {
       qrImg.src = 'https://api.qrserver.com/v1/create-qr-code/?size=140x140&data=' + encodeURIComponent(upiUrl);
     }

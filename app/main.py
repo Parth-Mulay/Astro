@@ -122,7 +122,7 @@ for d in [settings.UPLOADS_DIR, settings.REPORTS_DIR]:
         pass
 
 app = FastAPI(
-    title="AstroMatch – Astrology Platform",
+    title="Bhakti Astro Setu – Astrology Platform",
     docs_url=None if settings.ENVIRONMENT == "production" else "/docs",
     redoc_url=None if settings.ENVIRONMENT == "production" else "/redoc"
 )
@@ -501,7 +501,7 @@ async def http_exception_handler(request: Request, exc: HTTPException):
             <!DOCTYPE html>
             <html>
             <head>
-                <title>Access Restricted – AstroMatch</title>
+                <title>Access Restricted – Bhakti Astro Setu</title>
                 <link rel="stylesheet" href="/static/css/theme.css" />
                 <style>
                     body {{ display: flex; align-items: center; justify-content: center; min-height: 100vh; background: #0f172a; color: #f8fafc; font-family: system-ui, sans-serif; text-align: center; margin: 0; padding: 1rem; }}

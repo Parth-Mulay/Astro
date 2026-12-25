@@ -211,7 +211,7 @@ def admin_dashboard(request: Request, session_db: Session = Depends(get_session)
     
     # CMS / Configs
     commission_rate = float(get_config(session_db, "commission_rate", "0.20"))
-    announcement_text = get_config(session_db, "announcement_text", "Welcome to AstroMatch!")
+    announcement_text = get_config(session_db, "announcement_text", "Welcome to Bhakti Astro Setu!")
     maintenance_mode = get_config(session_db, "maintenance_mode", "false")
     support_email = get_config(session_db, "support_email", "support@astromatch.com")
     
